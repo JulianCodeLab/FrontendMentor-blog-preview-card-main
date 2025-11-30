@@ -1,0 +1,96 @@
+:root {
+  --background-color: hsl(47, 88%, 63%);
+  --white-color: hsl(0, 0%, 100%);
+  --gray-color: hsl(0, 0%, 42%);
+  --black-color: hsl(0, 0%, 7%);
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--background-color);
+}
+
+.card {
+  background-color: var(--white-color);
+  min-width: 235px;
+  border-radius: 12px;
+  border: thin solid var(--black-color);
+  box-shadow: 4px 4px 0px var(--black-color);
+  margin: 0;
+  height: 21rem;
+}
+
+.card-image {
+  width: 12.9rem;
+  display: block;
+  margin: 0.8rem auto;
+  border-radius: 8px;
+}
+
+.button {
+  display: inline-flex;
+  padding: 4px 5px;
+  margin-left: 0.8rem;
+  background-color: var(--background-color);
+  color: var(--black-color);
+  border: none;
+  border-radius: 3px;
+  text-decoration: none;
+  font-family: "Figtree", sans-serif;
+  font-weight: 700;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.paragraph-published {
+  font-family: "Figtree", sans-serif;
+  font-weight: 700;
+  font-size: 8.5px;
+  margin-left: 0.8rem;
+  color: var(--gray-color);
+}
+
+.heading-one {
+  font-family: "Figtree", sans-serif;
+  font-weight: 800;
+  line-height: 2.5;
+  font-size: 12.5px;
+  margin-left: 0.8rem;
+  color: var(--black-color);
+}
+
+.paragraph {
+  font-family: "Figtree", sans-serif;
+  font-weight: 700;
+  max-width: 13rem;
+  line-height: 1.7;
+  font-size: 8.9px;
+  margin-left: 0.8rem;
+  color: var(--gray-color);
+}
+
+.profile {
+  margin-bottom: 0;
+  display: flex;
+  margin: 0rem;
+}
+.avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-left: 0.8rem;
+  margin-top: 0.3rem;
+}
+.perfil-name {
+  display: inline;
+  font-family: "Figtree", sans-serif;
+  font-weight: 700;
+  font-size: 10px;
+  margin-bottom: 50px;
+  margin-left: 0.4rem;
+  line-height: 1.1;
+  color: var(--black-color);
+}
